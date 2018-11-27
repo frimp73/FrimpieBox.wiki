@@ -1,6 +1,9 @@
 Welcome to the FrimpieBox wiki!
 Detailed information (in German) see on my [blog](https://frimpiebox.blogspot.com)
 
+# Version 1.1.1
+ * bugfix for #7 Shutdown takes very long
+
 # Version 1.1.0
  * LED support added
 
